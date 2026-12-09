@@ -1,0 +1,176 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F7F9FC;
+    color: #0E1730;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F7F9FC;
+    color: #0E1730;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+/* Custom sleek scrollbar in existing calm blue colorway */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3E6FF4;
+}
+
+/* Infinite Marquee (Preloader & Editorial Ribbons) */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 22s linear infinite;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 26s linear infinite reverse;
+}
+
+/* Signature moncy.dev Hover Split-Roll Link */
+.hover-roll {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  line-height: 1.25;
+}
+
+.hover-roll-inner {
+  display: inline-block;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hover-roll-clone {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  display: inline-block;
+  color: #3E6FF4;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hover-roll:hover .hover-roll-inner,
+.hover-roll:hover .hover-roll-clone {
+  transform: translateY(-100%);
+}
+
+/* Hero alternating role animation */
+@keyframes roleCyclePrimary {
+  0%, 40% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+  48%, 90% {
+    transform: translateY(-108%);
+    opacity: 0;
+  }
+  98%, 100% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+@keyframes roleCycleSecondary {
+  0%, 40% {
+    transform: translateY(108%);
+    opacity: 0;
+  }
+  48%, 90% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+  98%, 100% {
+    transform: translateY(-108%);
+    opacity: 0;
+  }
+}
+
+.role-swap-primary {
+  animation: roleCyclePrimary 6.5s cubic-bezier(0.76, 0, 0.24, 1) infinite;
+}
+
+.role-swap-secondary {
+  animation: roleCycleSecondary 6.5s cubic-bezier(0.76, 0, 0.24, 1) infinite;
+}
+
+/* Architectural dashed box animation for What I Do */
+@keyframes dashMarch {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+.dashed-border-active rect {
+  animation: dashMarch 1.4s linear infinite;
+}
+
+/* Glowing timeline comet pulse */
+@keyframes cometPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 4px rgba(62, 111, 244, 0.2), 0 0 22px 6px rgba(62, 111, 244, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 9px rgba(62, 111, 244, 0.12), 0 0 32px 10px rgba(56, 189, 248, 0.55);
+  }
+}
+
+.timeline-comet {
+  animation: cometPulse 2.4s ease-in-out infinite;
+}
+
+/* Subtle stroke outline display typography */
+.text-stroke-ink {
+  -webkit-text-stroke: 1.5px rgba(14, 23, 48, 0.12);
+  color: transparent;
+}
+
+/* Hide scrollbar for horizontal touch fallback */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse,
+  .role-swap-primary,
+  .role-swap-secondary,
+  .timeline-comet {
+    animation: none !important;
+  }
+}
