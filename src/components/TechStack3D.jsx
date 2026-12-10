@@ -52,7 +52,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.roundRect(-84, -84, 168, 168, 20);
       ctx.fill();
       ctx.fillStyle = '#111827';
-      ctx.font = '800 94px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '800 94px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'right';
       ctx.textBaseline = 'bottom';
       ctx.fillText('JS', 72, 74);
@@ -74,7 +74,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.arc(0, -12, 14, 0, Math.PI * 2);
       ctx.fill();
       ctx.fillStyle = '#0E1730';
-      ctx.font = '700 32px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '700 32px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillText('React', 0, 82);
       break;
@@ -84,7 +84,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.fillRect(-94, -22, 34, 9);
       ctx.fillRect(-102, 0, 42, 9);
       ctx.fillRect(-90, 22, 30, 9);
-      ctx.font = 'italic 800 108px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = 'italic 800 108px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText('GO', 20, 4);
@@ -105,7 +105,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.arc(36, 42, 9, 0, Math.PI * 2);
       ctx.fill();
       ctx.fillStyle = '#0E1730';
-      ctx.font = '700 28px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '700 28px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillText('Python', 0, 98);
       break;
@@ -126,7 +126,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.closePath();
       ctx.fill();
       ctx.fillStyle = '#0E1730';
-      ctx.font = '700 28px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '700 28px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillText('FastAPI', 0, 90);
       break;
@@ -152,7 +152,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.arc(38, 4, 6, 0, Math.PI * 2);
       ctx.fill();
       ctx.fillStyle = '#0E1730';
-      ctx.font = '700 28px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '700 28px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillText('Docker', 0, 86);
       break;
@@ -171,7 +171,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       drawWave(8, -28);
       drawWave(-10, 12);
       ctx.fillStyle = '#0E1730';
-      ctx.font = '700 26px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '700 26px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillText('Tailwind', 0, 84);
       break;
@@ -182,7 +182,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.roundRect(-84, -84, 168, 168, 22);
       ctx.fill();
       ctx.fillStyle = '#FFFFFF';
-      ctx.font = '800 72px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '800 72px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText('SQL', 0, 4);
@@ -195,7 +195,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.arc(0, 0, 78, 0, Math.PI * 2);
       ctx.stroke();
       ctx.fillStyle = '#0E1730';
-      ctx.font = '700 74px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '700 74px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText('gin', 0, 2);
@@ -213,7 +213,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.closePath();
       ctx.fill();
       ctx.fillStyle = '#FFFFFF';
-      ctx.font = '800 44px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '800 44px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText('MV3', 0, 2);
@@ -232,7 +232,7 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.closePath();
       ctx.fill();
       ctx.fillStyle = '#FFFFFF';
-      ctx.font = '800 56px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '800 56px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText('C++', 0, 4);
@@ -273,19 +273,19 @@ function drawTechGraphic(ctx, id, cx, cy, scale) {
       ctx.closePath();
       ctx.fill();
       ctx.fillStyle = '#0E1730';
-      ctx.font = '700 26px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '700 26px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillText('Streamlit', 0, 68);
       break;
     }
     default: {
       ctx.fillStyle = '#0E1730';
-      ctx.font = '800 54px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '800 54px "Google Sans", system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText('</>', 0, -14);
       ctx.fillStyle = '#3E6FF4';
-      ctx.font = '700 28px "Space Grotesk", system-ui, sans-serif';
+      ctx.font = '700 28px "Google Sans", system-ui, sans-serif';
       ctx.fillText('HTML • CSS', 0, 50);
       break;
     }

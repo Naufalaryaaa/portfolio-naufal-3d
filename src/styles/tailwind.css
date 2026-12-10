@@ -10,14 +10,14 @@
   }
 
   body {
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-family: 'Google Sans', system-ui, -apple-system, sans-serif;
     background-color: #F7F9FC;
     color: #0E1730;
     overflow-x: hidden;
   }
 
   h1, h2, h3, h4, .font-display {
-    font-family: 'Space Grotesk', system-ui, sans-serif;
+    font-family: 'Google Sans', system-ui, -apple-system, sans-serif;
   }
 }
 
@@ -37,26 +37,18 @@
   background: #3E6FF4;
 }
 
-/* Infinite Marquee (Preloader & Editorial Ribbons) */
-@keyframes marqueeScroll {
-  0% {
-    transform: translateX(0%);
+/* Subtle orbital spin for preloader ring */
+@keyframes loaderOrbit {
+  from {
+    transform: rotate(0deg);
   }
-  100% {
-    transform: translateX(-50%);
+  to {
+    transform: rotate(360deg);
   }
 }
 
-.animate-marquee {
-  display: flex;
-  width: max-content;
-  animation: marqueeScroll 22s linear infinite;
-}
-
-.animate-marquee-reverse {
-  display: flex;
-  width: max-content;
-  animation: marqueeScroll 26s linear infinite reverse;
+.animate-loader-orbit {
+  animation: loaderOrbit 9s linear infinite;
 }
 
 /* Signature moncy.dev Hover Split-Roll Link */
@@ -166,8 +158,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-marquee,
-  .animate-marquee-reverse,
+  .animate-loader-orbit,
   .role-swap-primary,
   .role-swap-secondary,
   .timeline-comet {

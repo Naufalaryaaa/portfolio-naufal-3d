@@ -4,7 +4,9 @@ module.exports = {
 	theme: {
 		extend: {
 			fontFamily: {
-				inter: ['inter', 'serif'],
+				sans: ['"Google Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+				display: ['"Google Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+				mono: ['"Google Sans Code"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
 			},
 		},
 	},

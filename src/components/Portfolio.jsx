@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowUpRight, ShieldCheck, Database, Lock, Activity } from 'lucide-react';
+import { ArrowUpRight, Database, Activity } from 'lucide-react';
 import portfolio from '../data/portfolio';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -12,7 +12,7 @@ function ProjectPreview({ project }) {
       <img
         src={project.imgUrl}
         alt={project.title}
-        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+        className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
       />
     );
   }
@@ -62,55 +62,7 @@ function ProjectPreview({ project }) {
     );
   }
 
-  // Stylized UI preview for Web Security Guard (Chrome Extension MV3 + FastAPI)
-  return (
-    <div className="w-full h-full bg-gradient-to-br from-[#EFF6FF] via-white to-[#E0F2FE] p-5 flex flex-col justify-between relative overflow-hidden border-b border-slate-100">
-      <div className="absolute -right-8 -bottom-8 w-36 h-36 rounded-full bg-[#3E6FF4]/15 blur-2xl" />
-      <div className="flex items-center justify-between relative z-10">
-        <div className="flex items-center gap-2">
-          <span className="w-8 h-8 rounded-xl bg-[#3E6FF4] flex items-center justify-center text-white shadow-sm shadow-blue-500/30">
-            <ShieldCheck className="w-4 h-4" />
-          </span>
-          <div>
-            <p className="text-[10px] uppercase tracking-wider text-[#3E6FF4] font-bold">
-              Chrome Manifest V3
-            </p>
-            <p className="text-xs font-bold text-[#0E1730]">Web Security Guard</p>
-          </div>
-        </div>
-        <span className="px-2.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-xs font-bold text-[#3E6FF4]">
-          96 / 100
-        </span>
-      </div>
-
-      {/* Security Check Indicators */}
-      <div className="relative z-10 grid grid-cols-2 gap-2 my-3">
-        {[
-          { label: 'HTTPS / TLS', value: 'Verified' },
-          { label: 'Trackers', value: '0 Blocked' },
-          { label: 'Phishing Scan', value: 'Clean' },
-          { label: 'FastAPI Engine', value: '24ms' },
-        ].map((metric) => (
-          <div
-            key={metric.label}
-            className="px-2.5 py-2 rounded-xl bg-white/90 border border-slate-200/80 shadow-xs"
-          >
-            <p className="text-[9px] uppercase tracking-wider text-slate-400 font-semibold">
-              {metric.label}
-            </p>
-            <p className="text-xs font-bold text-[#0E1730] mt-0.5">{metric.value}</p>
-          </div>
-        ))}
-      </div>
-
-      <div className="relative z-10 flex items-center justify-between text-[10px] text-slate-500 font-medium">
-        <span className="inline-flex items-center gap-1 text-[#3E6FF4] font-semibold">
-          <Lock className="w-3 h-3" /> Rule-Based Risk Scoring
-        </span>
-        <span>Python &bull; FastAPI</span>
-      </div>
-    </div>
-  );
+  return null;
 }
 
 export default function Portfolio() {
@@ -175,7 +127,7 @@ export default function Portfolio() {
 
         <div className="flex flex-col md:items-end gap-2">
           <p className="text-slate-500 text-xs md:text-sm max-w-sm md:text-right">
-            Scroll to explore internship platforms, thesis security tools, and full-stack builds.
+            Scroll to explore AI copilots, internship platforms, thesis security tools, and full-stack builds.
           </p>
           {/* Desktop horizontal scroll progress bar */}
           <div className="hidden md:block w-44 h-1 rounded-full bg-slate-200 overflow-hidden">
