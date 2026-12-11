@@ -1,68 +1,21 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowUpRight, Database, Activity } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import portfolio from '../data/portfolio';
 
 gsap.registerPlugin(ScrollTrigger);
 
 function ProjectPreview({ project }) {
-  if (project.imgUrl) {
-    return (
-      <img
-        src={project.imgUrl}
-        alt={project.title}
-        className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
-      />
-    );
-  }
+  if (!project.imgUrl) return null;
 
-  // Stylized interactive-looking UI preview for PT Pindad Data Center Monitoring System
-  if (project.mockupType === 'datacenter') {
-    const bars = [38, 52, 47, 64, 59, 78, 72, 88, 84, 94];
-    return (
-      <div className="w-full h-full bg-gradient-to-br from-[#0E1730] via-[#172554] to-[#1E3A8A] p-5 flex flex-col justify-between relative overflow-hidden">
-        <div className="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-[#3E6FF4]/30 blur-2xl" />
-        <div className="flex items-center justify-between relative z-10">
-          <div className="flex items-center gap-2">
-            <span className="w-7 h-7 rounded-lg bg-[#3E6FF4]/25 border border-blue-400/30 flex items-center justify-center text-sky-300">
-              <Database className="w-4 h-4" />
-            </span>
-            <div>
-              <p className="text-[10px] uppercase tracking-wider text-blue-200/80 font-semibold">
-                PT Pindad DC Monitor
-              </p>
-              <p className="text-xs font-semibold text-white">SQL Storage Telemetry</p>
-            </div>
-          </div>
-          <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-emerald-400/15 border border-emerald-400/30 text-[10px] font-semibold text-emerald-300">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-            LIVE
-          </span>
-        </div>
-
-        {/* Mini Chart */}
-        <div className="relative z-10 flex items-end gap-1.5 h-24 pt-3 px-1">
-          {bars.map((h, i) => (
-            <div
-              key={i}
-              className="flex-1 rounded-t-md bg-gradient-to-t from-[#3E6FF4] to-sky-300/90 group-hover:brightness-110 transition-all duration-500"
-              style={{ height: `${h}%` }}
-            />
-          ))}
-        </div>
-
-        <div className="relative z-10 flex items-center justify-between pt-2 border-t border-white/10 text-[10px] text-blue-100/80 font-medium">
-          <span className="inline-flex items-center gap-1">
-            <Activity className="w-3 h-3 text-sky-300" /> Gin REST API
-          </span>
-          <span>Backup Sync: 99.8%</span>
-        </div>
-      </div>
-    );
-  }
-
-  return null;
+  return (
+    <img
+      src={project.imgUrl}
+      alt={project.title}
+      className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+    />
+  );
 }
 
 export default function Portfolio() {

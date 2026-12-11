@@ -3,11 +3,10 @@ export default [
     title: 'Data Center Monitoring System',
     category: 'Internship • PT Pindad (Persero)',
     description:
-      'Web-based monitoring platform to visualize database growth, track SQL backup file sizes, filter storage trends by date, and deliver real-time infrastructure dashboards.',
-    imgUrl: null,
-    mockupType: 'datacenter',
-    stack: ['React.js', 'Tailwind CSS', 'Golang', 'Gin', 'SQL', 'REST API'],
-    link: 'https://github.com/Naufalaryaaa',
+      'Full-stack database backup monitoring platform featuring 4 interactive Recharts dashboards, .sql snapshot upload with automatic size-drop anomaly alerts, inventory CRUD, CSV export, and JWT auth.',
+    imgUrl: '/assets/data-center-monitor.png',
+    stack: ['React', 'Tailwind CSS', 'Recharts', 'Golang', 'MySQL', 'JWT'],
+    link: 'https://github.com/Naufalaryaaa/Monitoring-Data-Center',
   },
   {
     title: 'Web Security Guard',
@@ -25,7 +24,7 @@ export default [
       'Unified AI workspace combining Hybrid RAG (pgvector + tsvector RRF with grounded citations) and safe AST-validated Text-to-SQL analytics with auto-charts, SSE streaming, and an Agentic Query Router.',
     imgUrl: '/assets/insightdock-ai.jpg',
     stack: ['Next.js', 'TypeScript', 'FastAPI', 'PostgreSQL', 'pgvector', 'Gemini API'],
-    link: 'https://github.com/Naufalaryaaa/insightdock',
+    link: 'https://insightdock-ai.vercel.app',
   },
   {
     title: 'BudgetBuddy App',
