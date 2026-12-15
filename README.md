@@ -1,4 +1,4 @@
-# portfolio-naufal-3d
+# Website Portfolio Naufal
 
 Interactive 3D developer portfolio for **Naufal Arya Putra, S.Kom.** — Computer Science (Software Engineering) graduate from BINUS University.
 
