@@ -18,6 +18,15 @@ export default [
     link: 'https://github.com/mhadityaps05/websecurity',
   },
   {
+    title: 'KEYSTRIKE — Street Typing Brawler',
+    category: 'Browser Game • 3D Typing Fighter',
+    description:
+      'Street-brawler typing game in real-time 3D: type to land combos & parries across a 20-stage Street Ladder and Endless Survival, duel friends in real-time 1v1 PvP (WebRTC), climb the global WPM leaderboard, and unlock 35+ 3D outfits with Google login & cloud save.',
+    imgUrl: '/assets/keystrike-street.png',
+    stack: ['TypeScript', 'Three.js', 'Vite', 'PeerJS (WebRTC)', 'Supabase'],
+    link: 'https://keystrike-street.vercel.app/',
+  },
+  {
     title: 'InsightDock AI',
     category: 'Full-Stack AI • RAG & Text-to-SQL',
     description:
@@ -43,14 +52,5 @@ export default [
     imgUrl: '/assets/budgetbuddy-landing.jpg',
     stack: ['HTML5', 'CSS3', 'JavaScript', 'Responsive UI'],
     link: 'https://budget-buddy-beta-topaz.vercel.app/',
-  },
-  {
-    title: 'GymME',
-    category: 'Full-Stack Web App',
-    description:
-      'Fitness & gym management web application engineered with ASP.NET MVC and C#.',
-    imgUrl: '/assets/gymme.png',
-    stack: ['C#', 'ASP.NET', 'CSS'],
-    link: 'https://github.com/Naufalaryaaa/GymME.git',
   },
 ];
